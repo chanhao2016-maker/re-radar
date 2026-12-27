@@ -302,4 +302,13 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import traceback
+    err = os.path.join(DATA, "build_error.txt")
+    try:
+        main()
+        if os.path.exists(err):
+            os.remove(err)
+    except Exception:
+        with open(err, "w") as f:
+            f.write(traceback.format_exc())
+        raise
