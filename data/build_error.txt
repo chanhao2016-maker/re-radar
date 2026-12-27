@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/runner/work/re-radar/re-radar/pipeline/build.py", line 308, in <module>
+    main()
+  File "/home/runner/work/re-radar/re-radar/pipeline/build.py", line 256, in main
+    by_week[iso_week(it["date"])].append(it)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/re-radar/re-radar/pipeline/common.py", line 122, in iso_week
+    y, w, _ = dt.date.fromisoformat(date_str[:10]).isocalendar()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Invalid isoformat string: '1-01-01'
