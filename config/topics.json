@@ -1,0 +1,28 @@
+{
+  "_note": "每个主题用关键词（正则，不分大小写）去配对标题和简介。一条可以属于几个主题。",
+  "topics": [
+    {"id": "rl", "label": "强化学习 / 后训练", "re": "reinforcement learning|\\bRL(HF|AIF|VR)?\\b|\\bGRPO\\b|\\bPPO\\b|\\bDPO\\b|post-?training|reward model|verifiable reward|preference optimi[sz]ation"},
+    {"id": "reasoning", "label": "推理能力 / 思考链", "re": "reasoning|chain[- ]of[- ]thought|\\bCoT\\b|test[- ]time (compute|scaling)|thinking model|inference[- ]time scaling"},
+    {"id": "agents", "label": "Agent / 工具使用", "re": "\\bagent(s|ic)?\\b|tool[- ]use|function calling|\\bMCP\\b|model context protocol|computer[- ]use|browser use"},
+    {"id": "coding", "label": "写代码的 AI", "re": "cod(ing|e) (agent|model|assistant|generation)|\\bSWE-?bench|claude code|codex|copilot|cursor\\b|vibe coding|program synthesis"},
+    {"id": "evals", "label": "评测 / Benchmark", "re": "\\bevals?\\b|evaluation|benchmark|leaderboard|\\bLLM[- ]as[- ]a[- ]judge|arena\\b"},
+    {"id": "interp", "label": "可解释性", "re": "interpretab|mechanistic|sparse autoencoder|\\bSAEs?\\b|circuits?\\b|feature (visuali[sz]ation|attribution)|probing|steering vector|attribution graph"},
+    {"id": "safety", "label": "对齐 / 安全", "re": "alignment|\\bAI safety|misalign|deceptive|scheming|reward hacking|jailbreak|red[- ]team|sandbagging|oversight|constitution(al)?|responsible scaling|guardrail|prompt injection"},
+    {"id": "pretrain", "label": "预训练 / 数据", "re": "pre-?train|training data|data (curation|mixture|filtering|quality)|synthetic data|dataset|tokeni[sz]"},
+    {"id": "scaling", "label": "Scaling laws / 训练方法", "re": "scaling law|compute[- ]optimal|optimi[sz]er|\\bMuon\\b|\\bAdam(W)?\\b|learning rate|hyperparameter|training (stability|instabilit)|loss spike"},
+    {"id": "arch", "label": "模型结构", "re": "architecture|attention (mechanism|variant|head)|linear attention|state[- ]space|\\bMamba\\b|\\bSSMs?\\b|mixture[- ]of[- ]experts|\\bMoE\\b|transformer variant|diffusion language model"},
+    {"id": "longctx", "label": "长上下文 / 记忆", "re": "long[- ]context|context window|\\bKV[- ]cache|memory (system|layer|for agents)|retrieval[- ]augmented|\\bRAG\\b"},
+    {"id": "inference", "label": "推理部署 / 加速", "re": "inference (engine|server|optimi[sz]ation|cost|speed)|serving|\\bvLLM\\b|SGLang|TensorRT|speculative decoding|latency|throughput|quantiz|distillation|\\bFP8\\b|\\bFP4\\b|\\bint4\\b"},
+    {"id": "systems", "label": "GPU / 分布式系统", "re": "\\bGPUs?\\b|\\bTPUs?\\b|\\bCUDA\\b|Triton|kernel|FlashAttention|distributed training|data parallel|tensor parallel|pipeline parallel|\\bFSDP\\b|\\bNCCL\\b|cluster|datacenter|data center|compute"},
+    {"id": "multimodal", "label": "多模态 / 视觉", "re": "multimodal|vision[- ]language|\\bVLMs?\\b|image (generation|understanding)|video (generation|model|understanding)|text-to-(image|video)|diffusion model"},
+    {"id": "speech", "label": "语音 / 音频", "re": "speech|\\bvoice\\b|audio|text-to-speech|\\bTTS\\b|\\bASR\\b|full-duplex"},
+    {"id": "robotics", "label": "机器人 / 具身", "re": "robot|embodied|manipulation policy|\\bVLA\\b|humanoid|world model"},
+    {"id": "science", "label": "AI for Science", "re": "protein|biolog|chemistry|material(s)? (discovery|science)|AlphaFold|drug discovery|weather forecast|mathematic(s|al) (proof|olympiad|discovery)|theorem prov|\\bLean\\b"},
+    {"id": "open", "label": "开源模型", "re": "open[- ]weights?|open[- ]source (model|LLM)|\\bLlama\\b|\\bQwen\\b|DeepSeek|Mistral|\\bGemma\\b|\\bOLMo\\b|Kimi|GLM-?\\d"},
+    {"id": "releases", "label": "新模型发布", "re": "\\bClaude\\b|\\bGPT-?\\d|\\bGemini\\b|\\bo\\d\\b|\\bGrok\\b|model card|system card|introducing|we're releasing|now available"},
+    {"id": "finetune", "label": "微调 / LoRA", "re": "fine-?tun|\\bLoRA\\b|\\bPEFT\\b|instruction tuning|\\bSFT\\b"},
+    {"id": "policy", "label": "政策 / 行业", "re": "regulat|policy|legislation|\\bact\\b|export control|lawsuit|copyright|funding round|valuation|acquisition|\\bIPO\\b"},
+    {"id": "career", "label": "职业 / 学习", "re": "career|hiring|interview|job market|research engineer|how to (become|get into|learn)|course|lecture|tutorial|curriculum"}
+  ],
+  "ai_filter": "\\bAI\\b|artificial intelligence|machine learning|\\bML\\b|deep learning|neural|\\bLLMs?\\b|language model|transformer|GPT|Claude|Gemini|OpenAI|Anthropic|DeepMind|Hugging ?Face|PyTorch|\\bJAX\\b|CUDA|\\bGPU|diffusion|agent|chatbot|inference|fine-?tun|embedding|reinforcement learning|DeepSeek|Qwen|Llama|Mistral|model weights|benchmark"
+}

@@ -1,0 +1,48 @@
+{
+  "_note": "kind: lab = 实验室官方, person = 个人博客, newsletter = 通讯/播客, forum = 论坛. type: rss = RSS/Atom; sitemap = 从网站地图找新文章; links = 从页面链接找新文章.",
+  "sources": [
+    {"id": "anthropic", "name": "Anthropic (News / Research / Engineering)", "kind": "lab", "type": "sitemap",
+     "url": "https://www.anthropic.com/sitemap.xml", "match": "anthropic\\.com/(research|engineering|news)/[^/]+/?$", "home": "https://www.anthropic.com/research"},
+    {"id": "transformer-circuits", "name": "Transformer Circuits", "kind": "lab", "type": "links",
+     "url": "https://transformer-circuits.pub/", "match": "transformer-circuits\\.pub/20\\d\\d/[^#?]+", "home": "https://transformer-circuits.pub/"},
+    {"id": "openai", "name": "OpenAI News", "kind": "lab", "type": "rss",
+     "url": "https://openai.com/news/rss.xml", "home": "https://openai.com/news/"},
+    {"id": "deepmind", "name": "Google DeepMind Blog", "kind": "lab", "type": "rss",
+     "url": "https://deepmind.google/blog/rss.xml", "home": "https://deepmind.google/discover/blog/"},
+
+    {"id": "karpathy", "name": "Andrej Karpathy", "kind": "person", "type": "rss",
+     "url": "https://karpathy.bearblog.dev/feed/", "alt": ["https://karpathy.github.io/feed.xml"], "home": "https://karpathy.bearblog.dev/"},
+    {"id": "lilianweng", "name": "Lilian Weng (Lil'Log)", "kind": "person", "type": "rss",
+     "url": "https://lilianweng.github.io/index.xml", "home": "https://lilianweng.github.io/"},
+    {"id": "huyenchip", "name": "Chip Huyen", "kind": "person", "type": "rss",
+     "url": "https://huyenchip.com/feed.xml", "home": "https://huyenchip.com/blog/"},
+    {"id": "eugeneyan", "name": "Eugene Yan", "kind": "person", "type": "rss",
+     "url": "https://eugeneyan.com/rss/", "home": "https://eugeneyan.com/"},
+    {"id": "hamel", "name": "Hamel Husain", "kind": "person", "type": "rss",
+     "url": "https://hamel.dev/index.xml", "home": "https://hamel.dev/"},
+    {"id": "raschka", "name": "Sebastian Raschka (Ahead of AI)", "kind": "person", "type": "rss",
+     "url": "https://magazine.sebastianraschka.com/feed", "home": "https://magazine.sebastianraschka.com/"},
+
+    {"id": "importai", "name": "Import AI (Jack Clark)", "kind": "newsletter", "type": "rss",
+     "url": "https://importai.substack.com/feed", "alt": ["https://jack-clark.net/feed/"], "home": "https://importai.substack.com/"},
+    {"id": "interconnects", "name": "Interconnects (Nathan Lambert)", "kind": "newsletter", "type": "rss",
+     "url": "https://www.interconnects.ai/feed", "home": "https://www.interconnects.ai/"},
+    {"id": "latentspace", "name": "Latent Space", "kind": "newsletter", "type": "rss",
+     "url": "https://www.latent.space/feed", "home": "https://www.latent.space/"},
+    {"id": "simonw", "name": "Simon Willison", "kind": "newsletter", "type": "rss",
+     "url": "https://simonwillison.net/atom/entries/", "home": "https://simonwillison.net/"},
+    {"id": "80k", "name": "80,000 Hours", "kind": "newsletter", "type": "rss",
+     "url": "https://80000hours.org/feed/", "home": "https://80000hours.org/", "filter_ai": true},
+
+    {"id": "alignmentforum", "name": "Alignment Forum", "kind": "forum", "type": "rss",
+     "url": "https://www.alignmentforum.org/feed.xml", "home": "https://www.alignmentforum.org/"},
+    {"id": "rml", "name": "r/MachineLearning", "kind": "forum", "type": "rss",
+     "url": "https://www.reddit.com/r/MachineLearning/top/.rss?t=week&limit=50", "home": "https://www.reddit.com/r/MachineLearning/"}
+  ],
+  "manual": [
+    {"name": "X (Twitter)", "why": "API 收费，网站不抓；需要自己看"},
+    {"name": "EleutherAI Discord", "why": "抓取违反 Discord 条款；需要自己看", "url": "https://discord.gg/eleutherai"},
+    {"name": "Stanford CS336", "why": "课程资料，不是每周更新", "url": "https://stanford-cs336.github.io/"},
+    {"name": "80,000 Hours ML engineering 职业指南", "why": "固定资料", "url": "https://80000hours.org/career-reviews/"}
+  ]
+}

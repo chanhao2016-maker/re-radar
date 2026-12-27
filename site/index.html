@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RE Radar · Research Engineer 每周热度</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <div>
+      <h1>RE Radar</h1>
+      <p class="sub">Research Engineer 领域这周在发生什么：实验室博客、研究者博客、通讯、热门论文、HN 讨论和招聘要求，每天更新，按周总结。</p>
+    </div>
+    <nav class="weeknav">
+      <button id="prev" aria-label="上一周">‹</button>
+      <select id="week"></select>
+      <button id="next" aria-label="下一周">›</button>
+    </nav>
+  </div>
+  <div class="wrap tabs">
+    <a href="#summary">总结</a><a href="#topics">主题热度</a><a href="#reads">值得看</a><a href="#jobs">职位技能</a><a href="#about">来源和方法</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="summary">
+    <h2>本周总结 <span id="range" class="muted"></span></h2>
+    <div id="partial" class="note" hidden>这周还没结束，数字会继续变。</div>
+    <div id="young" class="note" hidden>这周之前的数据不到 4 周，“升温 / 降温”的比较还不准。</div>
+    <ul id="sumlist" class="summary"></ul>
+  </section>
+
+  <section id="topics">
+    <h2>主题热度</h2>
+    <p class="muted">热度 = 这周相关内容的加权条数（下面“来源和方法”有算法）。小图是前 4 周加这周。点一行看这周的相关内容。</p>
+    <div id="topiclist"></div>
+    <h3>这周突然常出现的词</h3>
+    <p class="muted">标题里出现至少 3 次、来自至少 2 个来源，而且是前 4 周平均的 3 倍以上。常常是新模型或新方法的名字。</p>
+    <div id="terms" class="chips"></div>
+  </section>
+
+  <section id="reads">
+    <h2>值得看</h2>
+    <div class="grid2">
+      <div><h3>实验室</h3><ul id="lab" class="items"></ul></div>
+      <div><h3>研究者博客</h3><ul id="person" class="items"></ul></div>
+      <div><h3>通讯 / 播客</h3><ul id="newsletter" class="items"></ul></div>
+      <div><h3>论坛（Alignment Forum、r/MachineLearning）</h3><ul id="forum" class="items"></ul></div>
+      <div><h3>点赞最多的论文（HF Daily Papers）</h3><ul id="papers" class="items"></ul></div>
+      <div><h3>HN 上最热的 AI 讨论</h3><ul id="hn" class="items"></ul></div>
+    </div>
+  </section>
+
+  <section id="jobs">
+    <h2>Research Engineer 职位在要求什么</h2>
+    <p class="muted" id="jobsmeta"></p>
+    <div id="companies" class="cards"></div>
+    <div class="jobfilter">
+      <label>看哪家：<select id="jobco"><option value="">全部</option></select></label>
+    </div>
+    <div id="skills"></div>
+    <h3>职位列表</h3>
+    <ul id="postings" class="items compact"></ul>
+  </section>
+
+  <section id="about">
+    <h2>来源和方法</h2>
+    <h3>来源状态</h3>
+    <table id="sources" class="tbl"><thead><tr><th>来源</th><th>类型</th><th>状态</th><th>收集到</th></tr></thead><tbody></tbody></table>
+    <h3>没有自动收集，需要自己看</h3>
+    <ul id="manual"></ul>
+    <h3>怎么算</h3>
+    <ul class="method">
+      <li><b>一周</b>：星期一到星期日（UTC）。论文用它上 HF Daily Papers 的日子，HN 用发帖日，博客用发布日。</li>
+      <li><b>主题</b>：用关键词配对标题和简介，一条可以属于几个主题。每个主题的关键词列在下面。</li>
+      <li><b>加权</b>：实验室文章 4 分，研究者博客 3 分，通讯 2 分，论坛 1.5 分；论文 1 + log₂(1+赞数)/2；HN 1 + log₂(1+分数/5)/2。这样一篇 100 赞的论文约 4.3 分，和一篇实验室文章差不多。</li>
+      <li><b>升温</b>：(这周热度+2) ÷ (前 4 周平均+2) ≥ 1.8，而且这周热度 ≥ 6。<b>降温</b>：比值 ≤ 0.5，而且前 4 周平均 ≥ 6。</li>
+      <li><b>总结</b>：用固定的句子模板把上面的数字写出来，没有用 AI 模型，所以不会编内容，但也不会解释原因。</li>
+      <li><b>职位技能</b>：在 Anthropic、OpenAI、Google DeepMind 标题含 “Research Engineer” 的职位描述里找技能关键词，算有多少比例的职位提到。每周存一次快照，和上一次快照比。</li>
+    </ul>
+    <details><summary>每个主题的关键词</summary><table id="topicre" class="tbl small"><tbody></tbody></table></details>
+    <p class="muted" id="built"></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

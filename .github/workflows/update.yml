@@ -1,0 +1,64 @@
+name: update
+
+on:
+  schedule:
+    - cron: "17 22 * * *"   # every day 06:17 Malaysia time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["pipeline/**", "site/**", "config/**", ".github/workflows/**", "requirements.txt"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Blogs, labs, newsletters
+        run: python pipeline/fetch_feeds.py
+        continue-on-error: true
+      - name: HF Daily Papers and Hacker News
+        run: python pipeline/fetch_papers_hn.py
+        continue-on-error: true
+      - name: Job postings
+        run: python pipeline/fetch_jobs.py
+        continue-on-error: true
+      - name: Build weekly digest
+        run: python pipeline/build.py
+      - name: Save data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m "data $(date -u +%F)"
+            git pull --rebase
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
