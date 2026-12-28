@@ -1,158 +1,158 @@
 {
  "80k": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 8,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "alignmentforum": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 10,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "anthropic": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 526,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 651
  },
  "deepmind": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 100,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 1,
   "note": "",
   "ok": true,
   "seen": 100
  },
  "eugeneyan": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 217,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 217
  },
  "hamel": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 14,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 20
  },
  "hf": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_ok": "2026-12-27",
-  "new": 4226,
-  "note": "",
-  "ok": true,
-  "seen": 4226
+  "new": 0,
+  "note": "HTTP 400 on 2026-12-28",
+  "ok": false,
+  "seen": 0
  },
  "hn": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 1811,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 9,
   "note": "",
   "ok": true,
-  "seen": 1811
+  "seen": 171
  },
  "huyenchip": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 10,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "importai": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 10,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "interconnects": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 20,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 20
  },
  "jobs_anthropic": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 40,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 40
  },
  "jobs_deepmind": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 20,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 20
  },
  "jobs_openai": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 18,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 18
  },
  "karpathy": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 10,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "latentspace": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 20,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 20
  },
  "lilianweng": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 53,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 53
  },
  "openai": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 1490,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 1492
  },
  "raschka": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 20,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 20
  },
  "rml": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_ok": null,
   "new": 0,
   "note": "HTTP 404 https://www.reddit.com/r/MachineLearning/top/.rss?t=week&limit=50",
@@ -160,17 +160,17 @@
   "seen": 0
  },
  "simonw": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 15,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 15
  },
  "transformer-circuits": {
-  "checked": "2026-12-27",
-  "last_ok": "2026-12-27",
-  "new": 56,
+  "checked": "2026-12-28",
+  "last_ok": "2026-12-28",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 56
