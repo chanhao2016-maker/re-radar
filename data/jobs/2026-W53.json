@@ -1,6 +1,6 @@
 {
 "week": "2026-W53",
-"date": "2026-12-28",
+"date": "2026-12-29",
 "jobs": [
 {
 "company": "Anthropic",
@@ -428,7 +428,7 @@
 "team": "AI Research & Engineering",
 "location": "London, UK",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5115935008",
-"updated": "2026-12-10",
+"updated": "2026-12-28",
 "skills": [
 "python",
 "cpp",
@@ -595,7 +595,7 @@
 "team": "AI Research & Engineering",
 "location": "London, UK",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5264619008",
-"updated": "2026-12-10",
+"updated": "2026-12-28",
 "skills": [
 "python",
 "rl",
@@ -1111,26 +1111,6 @@
 },
 {
 "company": "Google DeepMind",
-"id": "deepmind:114469614724752070",
-"title": "Research Engineer, Gen Media, DeepMind",
-"team": "",
-"location": "Mountain View, CA, USA",
-"url": "https://www.google.com/about/careers/applications/jobs/results/114469614724752070-research-engineer-gen-media-deepmind",
-"updated": "",
-"skills": [
-"pytorch",
-"jax",
-"tensorflow",
-"profiling",
-"experiments",
-"collab",
-"bachelor"
-],
-"chars": 4678,
-"first_seen": "2026-12-27"
-},
-{
-"company": "Google DeepMind",
 "id": "deepmind:114669447741874886",
 "title": "Senior Research Engineer, Embodied Generalist Agent, Gaming, DeepMind",
 "team": "",
@@ -1477,29 +1457,6 @@
 "bachelor"
 ],
 "chars": 6405,
-"first_seen": "2026-12-27"
-},
-{
-"company": "Google DeepMind",
-"id": "deepmind:98309173208326854",
-"title": "Senior Research Engineer, AI Assisted Chip Design, DeepMind",
-"team": "",
-"location": "Mountain View, CA, USA",
-"url": "https://www.google.com/about/careers/applications/jobs/results/98309173208326854-senior-research-engineer-ai-assisted-chip-design-deepmind",
-"updated": "",
-"skills": [
-"profiling",
-"rl",
-"llm",
-"finetune",
-"evals",
-"agents",
-"swe",
-"collab",
-"phd",
-"bachelor"
-],
-"chars": 6473,
 "first_seen": "2026-12-27"
 },
 {
