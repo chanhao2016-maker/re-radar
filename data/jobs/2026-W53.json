@@ -1,6 +1,6 @@
 {
 "week": "2026-W53",
-"date": "2026-12-31",
+"date": "2027-01-01",
 "jobs": [
 {
 "company": "Anthropic",
@@ -1336,38 +1336,6 @@
 "bachelor"
 ],
 "chars": 6735,
-"first_seen": "2026-12-27"
-},
-{
-"company": "Google DeepMind",
-"id": "deepmind:92087368692966086",
-"title": "Research Engineer III, Representation Learning, DeepMind",
-"team": "",
-"location": "Mountain View, CA, USA",
-"url": "https://www.google.com/about/careers/applications/jobs/results/92087368692966086-research-engineer-iii-representation-learning-deepmind",
-"updated": "",
-"skills": [
-"python",
-"pytorch",
-"jax",
-"tensorflow",
-"profiling",
-"tpu",
-"distributed",
-"data",
-"inference",
-"rl",
-"finetune",
-"evals",
-"agents",
-"multimodal",
-"experiments",
-"papers",
-"swe",
-"collab",
-"bachelor"
-],
-"chars": 5598,
 "first_seen": "2026-12-27"
 },
 {
