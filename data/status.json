@@ -1,158 +1,158 @@
 {
  "80k": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "alignmentforum": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "anthropic": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 651
  },
  "deepmind": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 100
  },
  "eugeneyan": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 217
  },
  "hamel": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 20
  },
  "hf": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
-  "new": 53,
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
+  "new": 20,
   "note": "",
   "ok": true,
-  "seen": 345
+  "seen": 311
  },
  "hn": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
-  "new": 25,
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
+  "new": 14,
   "note": "",
   "ok": true,
-  "seen": 205
+  "seen": 188
  },
  "huyenchip": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "importai": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "interconnects": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 20
  },
  "jobs_anthropic": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 40
  },
  "jobs_deepmind": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 17
  },
  "jobs_openai": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 18
  },
  "karpathy": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 10
  },
  "latentspace": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
-  "new": 3,
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 20
  },
  "lilianweng": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 53
  },
  "openai": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
   "seen": 1492
  },
  "raschka": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
-  "new": 1,
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
+  "new": 0,
   "note": "",
   "ok": true,
   "seen": 20
  },
  "rml": {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "last_ok": null,
   "new": 0,
   "note": "HTTP 404 https://www.reddit.com/r/MachineLearning/top/.rss?t=week&limit=50",
@@ -160,16 +160,16 @@
   "seen": 0
  },
  "simonw": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 1,
   "note": "",
   "ok": true,
   "seen": 15
  },
  "transformer-circuits": {
-  "checked": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "checked": "2027-01-02",
+  "last_ok": "2027-01-02",
   "new": 0,
   "note": "",
   "ok": true,
